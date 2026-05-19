@@ -228,13 +228,19 @@
       return;
     }
 
+    // If we are currently speaking and click outside, stop reading and close player immediately
+    if (isSpeaking) {
+      stopSpeech();
+      hideWidgetUI();
+    }
+
     // Small delay to allow browser to register full selection coordinates
     setTimeout(() => {
       const selection = window.getSelection();
       const text = selection.toString().trim();
 
       // Ensure we have a valid selection (length >= 2 words/chars)
-      if (text.length >= 2 && !isSpeaking) {
+      if (text.length >= 2) {
         selectedText = text;
         initWidget();
 
@@ -245,10 +251,8 @@
         positionWidget(rect);
         triggerBtn.classList.add('visible');
       } else {
-        // If selection is cleared and we are NOT speaking, hide the floating trigger button
-        if (!isSpeaking) {
-          hideWidgetUI();
-        }
+        // If selection is cleared, hide the floating widget
+        hideWidgetUI();
       }
     }, 10);
   }
