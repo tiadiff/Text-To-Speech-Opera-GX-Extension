@@ -4,6 +4,8 @@
 
 With VoxFlow, you can highlight text on any webpage and listen to it instantly using your browser's highly natural, unlimited, and free built-in speech engines (like Google Voices or local system voices).
 
+<img width="314" height="497" alt="image" src="https://github.com/user-attachments/assets/49c1b342-27f1-43cd-a516-5802d9fb5a25" />
+
 ---
 
 ## 🌟 Key Features
