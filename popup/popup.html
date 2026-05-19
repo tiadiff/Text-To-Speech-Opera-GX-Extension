@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoxFlow - Opera GX TTS</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body data-theme="red">
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="logo-area">
+        <div class="logo-icon">
+          <div class="bar bar-1"></div>
+          <div class="bar bar-2"></div>
+          <div class="bar bar-3"></div>
+        </div>
+        <div class="logo-text">
+          <h1>Vox<span>Flow</span></h1>
+          <p>Opera GX Text-to-Speech</p>
+        </div>
+      </div>
+      
+      <!-- Enable Toggle -->
+      <label class="switch-container" title="Attiva/Disattiva estensione">
+        <input type="checkbox" id="extension-toggle" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <main>
+      <!-- Panel: Impostazioni Voce -->
+      <section class="panel">
+        <h2 class="panel-title">
+          <svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/>
+          </svg>
+          Sintesi Vocale
+        </h2>
+        
+        <div class="setting-group">
+          <label for="voice-select">Seleziona Voce</label>
+          <div class="select-wrapper">
+            <select id="voice-select">
+              <option value="">Caricamento voci...</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <div class="slider-header">
+            <label for="rate-slider">Velocità di lettura</label>
+            <span id="rate-value" class="badge">1.0x</span>
+          </div>
+          <input type="range" id="rate-slider" min="0.5" max="2.0" step="0.1" value="1.0">
+        </div>
+
+        <div class="setting-group">
+          <div class="slider-header">
+            <label for="pitch-slider">Tonalità (Pitch)</label>
+            <span id="pitch-value" class="badge">1.0</span>
+          </div>
+          <input type="range" id="pitch-slider" min="0.5" max="2.0" step="0.1" value="1.0">
+        </div>
+      </section>
+
+
+
+      <!-- Panel: Area Test -->
+      <section class="panel">
+        <h2 class="panel-title">
+          <svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          Test di Ascolto
+        </h2>
+        <div class="test-area">
+          <textarea id="test-text" rows="3" placeholder="Scrivi del testo per fare una prova...">Ciao! Questo è VoxFlow per Opera GX. Seleziona del testo su qualsiasi sito web per farlo leggere all'istante.</textarea>
+          <button id="test-play-btn" class="glowing-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+            Riproduci Test
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>VoxFlow v1.0.0 | Creato per Opera GX</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
