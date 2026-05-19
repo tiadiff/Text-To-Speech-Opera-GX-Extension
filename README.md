@@ -1,6 +1,6 @@
 # 🔊 VoxFlow - Opera GX Text-to-Speech Extension
 
-**VoxFlow** is a premium, lightweight, zero-configuration Text-to-Speech (TTS) browser extension built specifically to match the sleek gaming aesthetics of **Opera GX**. 
+**VoxFlow** is a premium, lightweight, zero-configuration Text-to-Speech (TTS) browser extension built specifically for **Opera GX**. 
 
 With VoxFlow, you can highlight text on any webpage and listen to it instantly using your browser's highly natural, unlimited, and free built-in speech engines (like Google Voices or local system voices).
 
